@@ -1,4 +1,5 @@
-Welcome to the Tod wiki! This Wiki contains documentation on installation, configuration, and other information for the Tod app.
+Welcome to the Tod wiki! 
+This Wiki contains documentation on installation, configuration, and other information for the Tod app.
 
 # Tod
 
