@@ -25,7 +25,7 @@
 
 - `~/.config/tod.cfg` on Linux
 - `~/Library/Application Support/tod.cfg` on Mac
-- No idea about Windows, sorry!
+- '%APPDATA%\tod.cfg' on Windows (C:\Users\username\AppData\Roaming\tod.cfg on most systems)
 
 ## Values
 
