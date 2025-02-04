@@ -17,7 +17,8 @@ cargo install tod
 
 You can then begin using tod:
 
-![usage](/Gif/usage.gif)
+![usage](https://github.com/user-attachments/assets/52c3e130-814a-42ac-ada7-ce47f572ea27)
+
 
 For more configuration, use case examples, and other documentation, see additional pages below:
 * [INSTALL](INSTALL.md)
