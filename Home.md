@@ -20,8 +20,8 @@ You can then begin using tod:
 ![usage](/Gif/usage.gif)
 
 For more configuration, use case examples, and other documentation, see additional pages below:
-[INSTALL](INSTALL.md)
-[USAGE](USAGE.md)
-[CONFIGURATION](CONFIGURE.md)
-[MOTIVATION](MOTIVATION.md)
-[CONTRIBUTIONS](CONTRIBUTE.md)
+* [INSTALL](INSTALL.md)
+* [USAGE](USAGE.md)
+* [CONFIGURATION](CONFIGURE.md)
+* [MOTIVATION](MOTIVATION.md)
+* [CONTRIBUTIONS](CONTRIBUTE.md)
