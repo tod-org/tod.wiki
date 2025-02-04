@@ -35,7 +35,6 @@ Options:
 
 And also use it to dig into subcommands
 
-```bash
 > tod task -h
 
 Commands for individual tasks
@@ -131,3 +130,25 @@ tod list view --project work
 ```bash
 tod config check-version || cargo install tod --force
 ```
+### Shell Script Autocompletions
+Tod can auto-generate bash/zsh/fsh shell with `shell completions` command.
+
+#### Generate the Shell Autocompletions for the appropriate shell. Supported shells are:
+- bash
+- elvish
+- fish
+- power-shell
+- zsh
+```bash
+tod shell completions <shell type>
+```
+The autocompletion file will need to be installed/added into your appropriate [Shell Completion](https://click.palletsprojects.com/en/stable/shell-completion/) file
+
+##### MacOS with [oh-my-zsh](https://ohmyz.sh/)
+On [MacOS](https://apple.github.io/swift-argument-parser/documentation/argumentparser/installingcompletionscripts/), if you have [oh-my-zsh](https://ohmyz.sh/) installed, the following Command will install shell completions to a file named `_tod`
+```zsh
+tod shell completions zsh > ~/.oh-my-zsh/completions/_tod
+```
+Your Terminal will need to be restarted to use the newly installed completion scripts.
+
+(Other terminals to be added)

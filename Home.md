@@ -1,3 +1,6 @@
+---
+pinned: true
+---
 # Tod
 
 Welcome to the Tod wiki! 
@@ -12,4 +15,13 @@ The quickest way to get started is to install using Cargo
 cargo install tod
 ```
 
+You can then begin using tod:
+
+![usage](/Gif/usage.gif)
+
 For more configuration, use case examples, and other documentation, see additional pages below:
+[INSTALL](INSTALL.md)
+[USAGE](USAGE.md)
+[CONFIGURATION](CONFIGURE.md)
+[MOTIVATION](MOTIVATION.md)
+[CONTRIBUTIONS](CONTRIBUTE.md)
