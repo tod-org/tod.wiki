@@ -5,3 +5,11 @@ Contributions are welcome, just please open up an issue before putting too much 
 ## Setting up for development
 
 You will need to install tarpaulin with `cargo install cargo-tarpaulin` before running `./test.sh` locally.
+
+
+
+### Rusty-hook
+
+If you are new to Rust Development, installing the (Rusty-hook)[https://github.com/swellaby/rusty-hook] Git Hook will automatically format and parse the code prior to commit, helping avoid failing CI tests.
+
+To install, simply run `cargo install rusty-hook` and `rusty-hook init` within the directory.
