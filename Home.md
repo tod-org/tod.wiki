@@ -1,6 +1,3 @@
----
-pinned: true
----
 # Tod
 
 Welcome to the Tod wiki!
