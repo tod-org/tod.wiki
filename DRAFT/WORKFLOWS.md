@@ -1,4 +1,4 @@
-Many users have found Tod beneficial to complete daily work. If you have a workflow that you use, please [let us know!](/CONTRIBUTE) your own workflows!
+Many users have found Tod beneficial to complete daily work. If you have a workflow that you use, please [let us know!](/CONTRIBUTE)
 
 * For [weekly review](https://www.todoist.com/productivity-methods/weekly-review) and processing  (From Tod developer [@alanvardy](https://github.com/alanvardy/tod/issues/355) )
 
