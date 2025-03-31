@@ -1,6 +1,6 @@
 # Motivation
 
-I am a developer who uses Todoist to reduce stress and cognitive overhead, by delegating things that a machine does well to a machine. This CLI application scratches some very specific itches for me, and I hope that it may be of use to others as well!
+I [@alanvaryd](https://github.com/alanvardy) am a developer who uses Todoist to reduce stress and cognitive overhead, by delegating things that a machine does well to a machine. This CLI application scratches some very specific itches for me, and I hope that it may be of use to others as well!
 
 Some points around my general strategy:
 
