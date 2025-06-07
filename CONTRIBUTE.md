@@ -1,15 +1,21 @@
 # Contributing
 
-Contributions are welcome, just please open up an issue before putting too much work into a PR. If you would like clarification on any tickets, be sure to ask! I also enjoy supporting people newer to Rust and am happy to review PRs and give pointers.
+Contributions are always welcome! Please open up an issue before putting too much work into a PR. If you would like clarification on any tickets, be sure to ask! I also enjoy supporting people newer to Rust and am happy to review PRs and give pointers.
+
+All development work should happen on a fork or separate branch and requires a PR review before merging.
 
 ## Setting up for development
 
 You will need to install tarpaulin with `cargo install cargo-tarpaulin` before running `./test.sh` locally.
-
-
 
 ### Rusty-hook
 
 If you are new to Rust Development, installing the [Rusty-hook](https://github.com/swellaby/rusty-hook) automatically create a Git Hook to format and parse the code prior to commit, helping avoid failing CI tests.
 
 To install, simply run `cargo install rusty-hook` and `rusty-hook init` within the directory.
+
+### Conventional Commits
+
+Commits to branches and forks can use any method, but commits that are fully integrated into code (`main` branch) must meet [Conventional Commit] specifications. If you are new to Conventional Commits, using [Commitizen](https://commitizen-tools.github.io/commitizen/) is an easy way to ensure your commits match Conventional Commit Specifications.
+
+Install [Git-Commitizen](https://crates.io/crates/git-commitizen) by running `cargo install git-commitizen`
