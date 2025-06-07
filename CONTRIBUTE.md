@@ -16,6 +16,8 @@ To install, simply run `cargo install rusty-hook` and `rusty-hook init` within t
 
 ### Conventional Commits
 
-Commits to branches and forks can use any method, but commits that are fully integrated into code (`main` branch) must meet [Conventional Commit](https://www.conventionalcommits.org/) specifications. If you are new to Conventional Commits, using [Commitizen](https://commitizen-tools.github.io/commitizen/) is an easy way to ensure your commits match Conventional Commit Specifications.
+Commits to branches and forks can use any method, but commits that are fully integrated into code (`main` branch) must meet [Conventional Commit](https://www.conventionalcommits.org/) specifications. 
+
+If you are new to Conventional Commits, using [Commitizen](https://commitizen-tools.github.io/commitizen/) is an easy way to ensure your commits match Conventional Commit Specifications.
 
 Install [Git-Commitizen](https://crates.io/crates/git-commitizen) by running `cargo install git-commitizen`
