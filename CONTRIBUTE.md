@@ -27,3 +27,6 @@ Install [Git-Commitizen](https://crates.io/crates/git-commitizen) by running `ca
 For any issues, remember to output a verbose debug) log with `tod -v <command>`
 
 If testing code, use `cargo run -- -v` (as the first -v will pass to cargo, not to tod)
+
+### Cargo Crates
+When adding Cargo Creates, please use exact version (i.e. `0.1.2`). [Dependabot](https://github.com/dependabot) will automatically update these as needed. 
