@@ -26,4 +26,4 @@ Install [Git-Commitizen](https://crates.io/crates/git-commitizen) by running `ca
 
 For any issues, remember to output a verbose debug) log with `tod -v <command>`
 
-If testing code, use `cargo run -- -v` (as the first -v would pass to cargo run, not to tod)
+If testing code, use `cargo run -- -v` (as the first -v will pass to cargo, not to tod)
