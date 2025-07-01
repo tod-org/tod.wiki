@@ -8,6 +8,14 @@ All development work should happen on a fork or separate branch and requires a P
 
 You will need to install tarpaulin with `cargo install cargo-tarpaulin` before running `./test.sh` locally.
 
+## New Contributors and Rustaceans
+
+If you are new to Rust Development, we have a few tools and things you should be familiar that can help with ensuring you have good quality code.
+
+#### Required
+1. All PRs must pass all test cases. We recommend using [nextest](https://nexte.st/). Run `cargo nextest run --all --all-features` and ensure they pass. 
+2. All commits must be in [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) format. Ensure commits are in that format.
+
 ### Rusty-hook
 
 If you are new to Rust Development, installing the [Rusty-hook](https://github.com/swellaby/rusty-hook) automatically creates a Git Hook to format and parse the code prior to commit, helping avoid failing CI tests.
@@ -17,6 +25,8 @@ To install, simply run `cargo install rusty-hook` and `rusty-hook init` within t
 ### Conventional Commits
 
 Commits to branches and forks can use any method, but commits that are fully integrated into code (`main` branch) must meet [Conventional Commit](https://www.conventionalcommits.org/) specifications. 
+
+#### Commitizen
 
 If you are new to Conventional Commits, using [Commitizen](https://commitizen-tools.github.io/commitizen/) is an easy way to ensure your commits match Conventional Commit Specifications.
 
