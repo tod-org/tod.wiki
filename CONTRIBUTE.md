@@ -15,6 +15,8 @@ If you are new to Rust Development, we have a few tools and things you should be
 #### Required
 1. All PRs must pass all test cases. We recommend using [nextest](https://nexte.st/). Run `cargo nextest run --all --all-features` and ensure they pass. 
 2. All commits must be in [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) format. Ensure commits are in that format.
+3. Any new code requires test cases to be added. [Codecov](https://about.codecov.io/) will check for coverage of test cases.  For any assertions, use [pretty_assertions](https://docs.rs/pretty_assertions/latest/pretty_assertions/)
+
 
 ### Rusty-hook
 
