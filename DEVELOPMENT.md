@@ -7,4 +7,4 @@ Ensure that any URLs and addresses printed to the console are formatted using OS
 
 #### Test Cases
 
-All added code is reviewed by Codecov, and should have test cases (where possible). Network tests can be mockd with [Mockito](https://docs.rs/mockito/latest/mockito/).  [nexte.st](https://nexte.st) is used to run tests, so any tests that might conflict (such as ones involving a mock'd network socket) need to be marked with `cfg:
+All added code is reviewed by Codecov, and should have test cases (where possible). Network tests can be mockd with [Mockito](https://docs.rs/mockito/latest/mockito/).  [nexte.st](https://nexte.st) is used to run tests, so any tests that might conflict may need to run serially or use random assignments.
