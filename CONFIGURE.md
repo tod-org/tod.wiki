@@ -211,6 +211,8 @@ Defaults:
 
 These values are u8, so they can be 0-255 (must not exceed 255) - if they exceed 255, Tod will report a config parse error.
 
+For examples, see [sort_value_examples](#sort_value_examples)
+
 ### spinners
 
 ``` json
@@ -336,3 +338,74 @@ Defaults to `None`. This field must be a valid JSON-escaped regex value. Any com
 ```
 
 Outputs additional information in console to assist with debugging.
+
+
+
+### Configuration Examples
+
+#### sort_value_examples
+
+The following example will sort based on priority, then due date (including a deadline/due date 14 days in advance).
+```json
+  "sort_value": {
+    "deadline_days": 14,
+    "deadline_value": 3,
+    "no_due_date": 10,
+    "not_recurring": 0,
+    "now": 50,
+    "overdue": 54,
+    "priority_high": 200,
+    "priority_low": 100,
+    "priority_medium": 150,
+    "priority_none": 50,
+    "today": 42
+  },
+```
+This example sorts based on NOW, then Due, then Priority (with priority only used for tie-breaking)
+```json
+{
+  "deadline_days": 14,
+  "deadline_value": 3,
+
+  "no_due_date": 5,
+  "not_recurring": 0,
+  "now": 255,
+  "overdue": 200,
+  "today": 150,
+  "priority_high": 4,
+  "priority_medium": 3,
+  "priority_low": 2,
+  "priority_none": 1
+}
+```
+This example sorts based on Due Date only, then prrority
+```json
+{
+  "deadline_days": 14,
+  "deadline_value": 10,
+  "no_due_date": 0,
+  "not_recurring": 0,
+  "now": 50,
+  "overdue": 150,
+  "today": 100,
+  "priority_high": 4,
+  "priority_medium": 3,
+  "priority_low": 2,
+  "priority_none": 1
+}
+```
+This example purely uses due date (ignores priority)
+```json
+  "deadline_days": 14,
+  "deadline_value": 18,
+  "no_due_date": 0,
+  "not_recurring": 0,
+  "now": 50,
+  "overdue": 255,
+  "today": 180,
+  "priority_high": 0,
+  "priority_medium": 0,
+  "priority_low": 0,
+  "priority_none": 0
+}
+```
